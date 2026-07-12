@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible defect without sensitive data
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include credentials, private logs, Agent memory, trading data, or personal network information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Provide the smallest safe example and exact command.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ProofRail version
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and Python version
+    validations:
+      required: true

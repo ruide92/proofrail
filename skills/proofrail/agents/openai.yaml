@@ -1,0 +1,5 @@
+interface:
+  display_name: "ProofRail"
+  short_description: "Evidence-first safety, drift, and verification guardrail"
+  brand_color: "#2563EB"
+  default_prompt: "Use $proofrail to inspect this agent change, find root cause, and verify the result with fresh evidence."
